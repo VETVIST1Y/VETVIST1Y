@@ -1,7 +1,7 @@
 <h1 align="center">VETVIST1Y</h1>
 
 <p align="center"><b>Python · Telegram · Heroku Userbot</b></p>
-<p align="center"><a href="https://github.com/VETVIST1Y/Heroku-Modules#catalog">Каталог модулей</a>　/　<a href="https://github.com/VETVIST1Y/Heroku-Modules#install">Установка</a>　/　<a href="https://t.me/dima_vetvistiy">Telegram</a></p>
+<p align="center"><a href="https://github.com/VETVIST1Y/Heroku-Modules#catalog">Каталог модулей</a>　/　<a href="https://github.com/VETVIST1Y/Heroku-Modules#install">Установка</a>　/　<a href="https://t.me/HerokuModulesRU">Канал Vetka</a>　/　<a href="https://t.me/dima_vetvistiy">Telegram</a></p>
 
 ## Привет, я Дима 👋
 
@@ -17,6 +17,10 @@
 | [**VetkaModules**](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/VetkaModulesMod.py) | Открыть список установленных модулей, посмотреть исходники или выгрузить модуль |
 
 [**Все модули и команды →**](https://github.com/VETVIST1Y/Heroku-Modules#catalog)
+
+### PUBG Rank
+
+В Telegram Mini App можно посмотреть свой ранг, статистику и десятку лидеров. [Интерфейс](https://github.com/VETVIST1Y/bot-privacy/blob/main/menu.html) показывает данные, а [сервер на Python](https://github.com/VETVIST1Y/pubgrank-api) принимает обновления и формирует рейтинг.
 
 ---
 
