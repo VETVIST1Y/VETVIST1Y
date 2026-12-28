@@ -1,4 +1,4 @@
-<h1 align="center">VETVIST1Y</h1>
+![Vetka by VETVIST1Y](https://raw.githubusercontent.com/VETVIST1Y/Heroku-Modules/main/docs/vetka.jpg)
 
 <p align="center"><b>Python · Telegram · Heroku Userbot</b></p>
 <p align="center"><a href="https://github.com/VETVIST1Y/Heroku-Modules#catalog">Каталог модулей</a>　/　<a href="https://github.com/VETVIST1Y/Heroku-Modules#install">Установка</a>　/　<a href="https://t.me/HerokuModulesRU">Канал Vetka</a>　/　<a href="https://t.me/dima_vetvistiy">Telegram</a></p>
@@ -7,16 +7,15 @@
 
 Пишу модули для Telegram под именем **Vetka**. Люблю, когда для привычного действия хватает одной команды. Например, отвечаешь на видео командой `.circle` — и в чате появляется кружок.
 
-### Из коллекции Vetka
+### Три модуля, с которых можно начать
 
-| Модуль | Что можно сделать в Telegram |
+| Модуль | Что попробовать |
 | --- | --- |
-| [**VetkaCircle**](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/VetkaCircleMod.py) | Превратить видео в кружок и отправить его в чат или личку |
-| [**VetkaArchive**](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/VetkaArchiveMod.py) | Собрать архив переписки за нужный период и следить за ходом экспорта |
-| [**VetkaEmoji**](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/VetkaEmojiMod.py) | Собрать коллекцию кастомных эмодзи и быстро найти нужный |
-| [**VetkaModules**](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/VetkaModulesMod.py) | Открыть список установленных модулей, посмотреть исходники или выгрузить модуль |
+| [**VetkaNotify**](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/VetkaNotifyMod.py) | Открой `.vnotify`, чтобы проверить уведомления об упоминаниях и изменениях в чатах |
+| [**VetkaArchivePlus**](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/VetkaArchivePlusMod.py) | Собери последние 100 сообщений через `.varchive --last 100` или посмотри [пример архива](https://raw.githubusercontent.com/VETVIST1Y/Heroku-Modules/main/docs/archive-demo.zip) |
+| [**VetkaManager**](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/VetkaManagerMod.py) | Открой список модулей через `.vmods` и посмотри исходный код |
 
-[**Все модули и команды →**](https://github.com/VETVIST1Y/Heroku-Modules#catalog)
+[Все модули](https://github.com/VETVIST1Y/Heroku-Modules#catalog) · [Обновления](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/CHANGELOG.md) · [English guide](https://github.com/VETVIST1Y/Heroku-Modules/blob/main/README.en.md)
 
 ### PUBG Rank
 
